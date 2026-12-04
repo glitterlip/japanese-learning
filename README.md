@@ -137,6 +137,8 @@ Japanese Learning Resource 收集的日语学习资源.
 [NHK Easy News](/Reading/NHKEasyNews.md): 新手推荐,NHK新闻的简单版
 
 [NHK Eaiser](/Reading/NHKEasier.md): 收录了nhk easy news 2017年到现在的所有文章,可以下载epub格式电子书
+
+[JLPT Read](https://jlptread.com/zh): JLPT N5–N1 分级日语短文阅读网站（兼有 iOS/Android App），每篇故事提供两个难度级别，带可选振假名、朗读音频、中英繁韩译文与点词查义，另有免费假名/汉字笔顺动画、振假名转换器和可打印 PDF 字帖。每日免费读 5 篇无需注册，Pro 为可选订阅（故事由 AI 辅助起草经编辑校对，音频为 AI 合成）。
 ## 工作
 WIP
 ## 社群
