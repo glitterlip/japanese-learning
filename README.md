@@ -130,6 +130,8 @@ Japanese Learning Resource 收集的日语学习资源.
 ## 阅读
 [捧读](/Reading/捧读.md): 收费。一个阅读器，还内置了浏览器。你可以导入epub读电子书，会帮你翻译，分析句子结构，词性，语法点，还可以朗读。
 
+[LightNovelLingo](https://lightnovellingo.com/?utm_source=github&utm_medium=awesome_list&utm_campaign=backlink_batch1): 直接在浏览器读日文公版名著或导入自己的无 DRM 日文轻小说（EPUB/TXT），句下看语境注释与假名，读熟的词会自动退隐（内置公版书免注册免费读，导入长书可选单次额度包）。
+
 [note.com](/Reading/Note.md): 这个网站里面的文章很不错,不像新闻那么严肃,也没小说那么长,都是普通人自己写的文章然后投稿的,涵盖的范围也很广,图文并茂.
 
 [青空文库](/Reading/Aozora.md): 版权过期的日语文学作品
