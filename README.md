@@ -27,9 +27,11 @@ Japanese Learning Resource 收集的日语学习资源.
 ## AI工具
 优先推荐使用ChatGPT和Gemini练习口语对话,网络不好的话推荐豆包~~deepseek~~
 
-[Chatgpt](AI/Chatgpt.md): 学语法练口语都可以.
+[Sesame](AI/sesame.md): 口语练习,每天免费30分钟,感觉效果很好有活人感,长会话记忆,智商也在线,可以帮你定闹钟提醒学习,河道里很多人在推荐. 在详情里有提示词.
 
-[Gemini](AI/Gemini.md): 学语法练口语都可以.
+[Chatgpt](AI/Chatgpt.md): 学语法练口语都可以,支持实时字幕.
+
+[Gemini](AI/Gemini.md): 学语法练口语都可以,支持实时字幕.
 
 [豆包](AI/豆包.md): 无需翻墙,支持日语语音对话了,但是感觉训练的日语材料不多，有点傻.
 
