@@ -53,6 +53,8 @@ Japanese Learning Resource 收集的日语学习资源.
 
 [Ries](AI/Ries.md): 这家现在好像转型了,现在在做文本语法检查纠正了?
 
+[Lingo Arena](https://lingo-arena.com): 日语学习 App(JLPT N5–N1,也支持英语和法语),按等级练习词汇和语法,每道题都有知识点讲解,可以练听说读写,还能用文字或免手持语音和 AI 实时对话并获得纠错。有网页版、iOS 和 [Android](https://lingo-arena.com)
+
 ## 兴趣是最好的老师
 [marumaru-x](Hobby/marumaru.md) 唱歌学日语,有歌曲mv,还有中日双语歌词,日语歌词还带假名
 
